@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables — never commit secrets
+.env
+.env.*
+!.env.example
+
+# Generated data files (rebuilt by ingest_recipes.py)
+data/recipe_vectors.npy
+data/recipe_ids.json
+
+# Logs and runtime output
+*.log
+server_out.txt
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
